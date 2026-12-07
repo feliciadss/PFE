@@ -1,0 +1,425 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://cran.r-project.org/web/packages/PFIM/index.html
+Subject: CRAN: Package PFIM
+Date: Mon, 07 Dec 2026 20:54:47 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--gK528pZVKBid78bk3EaB9eH38sO3QydfYJTSGiKBxj----"
+
+
+------MultipartBoundary--gK528pZVKBid78bk3EaB9eH38sO3QydfYJTSGiKBxj----
+Content-Type: text/html
+Content-ID: <frame-9AE7B56F7A611E42168621BEAC4998B1@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cran.r-project.org/web/packages/PFIM/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-a5b2ac5b-f184-45d7-8483-e0cb1827cbb4@mhtml.blink" />
+<title>CRAN: Package PFIM</title>
+<link rel=3D"canonical" href=3D"https://cran.r-project.org/package=3DPFIM">
+<link rel=3D"stylesheet" type=3D"text/css" href=3D"https://cran.r-project.o=
+rg/web/CRAN_web.css">
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0, user-scalable=3Dyes">
+<meta name=3D"citation_title" content=3D"Population Fisher Information Matr=
+ix [R package PFIM version 8.0.1]">
+<meta name=3D"citation_author" content=3D"Romain Leroux">
+<meta name=3D"citation_publication_date" content=3D"2026-10-16">
+<meta name=3D"citation_public_url" content=3D"https://CRAN.R-project.org/pa=
+ckage=3DPFIM">
+<meta name=3D"DC.identifier" content=3D"https://CRAN.R-project.org/package=
+=3DPFIM">
+<meta name=3D"DC.publisher" content=3D"Comprehensive R Archive Network (CRA=
+N)">
+<meta name=3D"twitter:card" content=3D"summary">
+<meta property=3D"og:title" content=3D"PFIM: Population Fisher Information =
+Matrix">
+<meta property=3D"og:description" content=3D"Evaluate or optimize designs f=
+or nonlinear mixed effects models using the Fisher Information matrix; see =
+&amp;lt;&lt;a href=3D&quot;https://doi.org/10.1093%2Fbiomet%2F84.2.429&quot=
+; target=3D&quot;_top&quot;&gt;doi:10.1093/biomet/84.2.429&lt;/a&gt;&amp;gt=
+; and &amp;lt;&lt;a href=3D&quot;https://doi.org/10.1016%2FS0169-2607%2800%=
+2900117-6&quot; target=3D&quot;_top&quot;&gt;doi:10.1016/S0169-2607(00)0011=
+7-6&lt;/a&gt;&amp;gt;. Supports population, individual, and Bayesian 'FIMs'=
+, covariates, inter-occasion variability, and D-optimal search ('Fedorov-Wy=
+nn', multiplicative, simplex, 'PSO', 'PGBO').">
+<meta property=3D"og:image" content=3D"https://CRAN.R-project.org/CRANlogo.=
+png">
+<meta property=3D"og:type" content=3D"website">
+<meta property=3D"og:url" content=3D"https://CRAN.R-project.org/package=3DP=
+FIM">
+
+</head>
+<body>
+<div class=3D"container">
+<h2>PFIM: Population Fisher Information Matrix</h2>
+<p>Evaluate or optimize designs for nonlinear mixed effects models
+    using the Fisher Information matrix; see &lt;<a href=3D"https://doi.org=
+/10.1093%2Fbiomet%2F84.2.429" target=3D"_top">doi:10.1093/biomet/84.2.429</=
+a>&gt; and
+    &lt;<a href=3D"https://doi.org/10.1016%2FS0169-2607%2800%2900117-6" tar=
+get=3D"_top">doi:10.1016/S0169-2607(00)00117-6</a>&gt;. Supports population=
+, individual, and
+    Bayesian 'FIMs', covariates, inter-occasion variability, and D-optimal =
+search
+    ('Fedorov-Wynn', multiplicative, simplex, 'PSO', 'PGBO').</p>
+<table>
+<tbody><tr>
+<td>Version:</td>
+<td>8.0.1</td>
+</tr>
+<tr>
+<td>Depends:</td>
+<td>R (=E2=89=A5 4.5.0)</td>
+</tr>
+<tr>
+<td>Imports:</td>
+<td><a href=3D"https://cran.r-project.org/doc/manuals/r-patched/packages/ut=
+ils/refman/utils.html" target=3D"_top"><span class=3D"R_base">utils</span><=
+/a>, <a href=3D"https://cran.r-project.org/web/packages/Deriv/index.html"><=
+span class=3D"CRAN">Deriv</span></a>, <a href=3D"https://cran.r-project.org=
+/web/packages/Rcpp/index.html"><span class=3D"CRAN">Rcpp</span></a>, <a hre=
+f=3D"https://cran.r-project.org/doc/manuals/r-patched/packages/methods/refm=
+an/methods.html" target=3D"_top"><span class=3D"R_base">methods</span></a>,=
+ <a href=3D"https://cran.r-project.org/web/packages/deSolve/index.html"><sp=
+an class=3D"CRAN">deSolve</span></a>, <a href=3D"https://cran.r-project.org=
+/web/packages/purrr/index.html"><span class=3D"CRAN">purrr</span></a>, <a h=
+ref=3D"https://cran.r-project.org/web/packages/stringr/index.html"><span cl=
+ass=3D"CRAN">stringr</span></a>, <a href=3D"https://cran.r-project.org/web/=
+packages/S7/index.html"><span class=3D"CRAN">S7</span></a> (=E2=89=A5
+0.2.0), <a href=3D"https://cran.r-project.org/web/packages/Matrix/index.htm=
+l"><span class=3D"CRAN">Matrix</span></a>, <a href=3D"https://cran.r-projec=
+t.org/web/packages/ggplot2/index.html"><span class=3D"CRAN">ggplot2</span><=
+/a> (=E2=89=A5 3.5.0), <a href=3D"https://cran.r-project.org/web/packages/k=
+ableExtra/index.html"><span class=3D"CRAN">kableExtra</span></a>, <a href=
+=3D"https://cran.r-project.org/web/packages/tibble/index.html"><span class=
+=3D"CRAN">tibble</span></a>, <a href=3D"https://cran.r-project.org/web/pack=
+ages/scales/index.html"><span class=3D"CRAN">scales</span></a>, <a href=3D"=
+https://cran.r-project.org/doc/manuals/r-patched/packages/stats/refman/stat=
+s.html" target=3D"_top"><span class=3D"R_base">stats</span></a>, <a href=3D=
+"https://cran.r-project.org/web/packages/rmarkdown/index.html"><span class=
+=3D"CRAN">rmarkdown</span></a>, <a href=3D"https://cran.r-project.org/web/p=
+ackages/rlang/index.html"><span class=3D"CRAN">rlang</span></a>, <a href=3D=
+"https://cran.r-project.org/web/packages/knitr/index.html"><span class=3D"C=
+RAN">knitr</span></a>, <a href=3D"https://cran.r-project.org/doc/manuals/r-=
+patched/packages/tools/refman/tools.html" target=3D"_top"><span class=3D"R_=
+base">tools</span></a>, <a href=3D"https://cran.r-project.org/doc/manuals/r=
+-patched/packages/grDevices/refman/grDevices.html" target=3D"_top"><span cl=
+ass=3D"R_base">grDevices</span></a></td>
+</tr>
+<tr>
+<td>LinkingTo:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/Rcpp/index.html"><sp=
+an class=3D"CRAN">Rcpp</span></a>, <a href=3D"https://cran.r-project.org/we=
+b/packages/RcppArmadillo/index.html"><span class=3D"CRAN">RcppArmadillo</sp=
+an></a></td>
+</tr>
+<tr>
+<td>Suggests:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/testthat/index.html"=
+><span class=3D"CRAN">testthat</span></a> (=E2=89=A5 3.2.3), <a href=3D"htt=
+ps://cran.r-project.org/web/packages/withr/index.html"><span class=3D"CRAN"=
+>withr</span></a></td>
+</tr>
+<tr>
+<td>Published:</td>
+<td>2026-10-16</td>
+</tr>
+<tr>
+<td>DOI:</td>
+<td><a href=3D"https://doi.org/10.32614/CRAN.package.PFIM">10.32614/CRAN.pa=
+ckage.PFIM</a></td>
+</tr>
+<tr>
+<td>Author:</td>
+<td>Romain Leroux <a href=3D"https://orcid.org/0009-0009-5779-5303" target=
+=3D"_top"><img alt=3D"ORCID iD" src=3D"https://cran.r-project.org/web/orcid=
+.svg" style=3D"width:16px; height:16px; margin-left:4px; margin-right:4px; =
+vertical-align:middle" width=3D"16" height=3D"16"></a>
+    [aut],
+  France Mentr=C3=A9 <a href=3D"https://orcid.org/0000-0002-7045-1275" targ=
+et=3D"_top"><img alt=3D"ORCID iD" src=3D"https://cran.r-project.org/web/orc=
+id.svg" style=3D"width:16px; height:16px; margin-left:4px; margin-right:4px=
+; vertical-align:middle" width=3D"16" height=3D"16"></a>
+    [cre],
+  Lucie Fayette <a href=3D"https://orcid.org/0009-0001-0048-5998" target=3D=
+"_top"><img alt=3D"ORCID iD" src=3D"https://cran.r-project.org/web/orcid.sv=
+g" style=3D"width:16px; height:16px; margin-left:4px; margin-right:4px; ver=
+tical-align:middle" width=3D"16" height=3D"16"></a>
+    [ctb],
+  Antoine Croxo <a href=3D"https://orcid.org/0009-0007-4726-5259" target=3D=
+"_top"><img alt=3D"ORCID iD" src=3D"https://cran.r-project.org/web/orcid.sv=
+g" style=3D"width:16px; height:16px; margin-left:4px; margin-right:4px; ver=
+tical-align:middle" width=3D"16" height=3D"16"></a>
+    [ctb],
+  J=C3=A9r=C3=A9my Seurat <a href=3D"https://orcid.org/0000-0002-8127-7751"=
+ target=3D"_top"><img alt=3D"ORCID iD" src=3D"https://cran.r-project.org/we=
+b/orcid.svg" style=3D"width:16px; height:16px; margin-left:4px; margin-righ=
+t:4px; vertical-align:middle" width=3D"16" height=3D"16"></a>
+    [ctb]</td>
+</tr>
+<tr>
+<td>Maintainer:</td>
+<td>France Mentr=C3=A9  &lt;pfim at inserm.fr&gt;</td>
+</tr>
+<tr>
+<td>BugReports:</td>
+<td><a href=3D"https://github.com/iame-researchCenter/PFIM/issues" target=
+=3D"_top"><span class=3D"GitHub">https://github.com/iame-researchCenter/PFI=
+M/issues</span></a></td>
+</tr>
+<tr>
+<td>License:</td>
+<td><a href=3D"https://cran.r-project.org/web/licenses/GPL-3"><span class=
+=3D"CRAN">GPL-3</span></a></td>
+</tr>
+<tr>
+<td>URL:</td>
+<td><a href=3D"https://github.com/iame-researchCenter/PFIM" target=3D"_top"=
+><span class=3D"GitHub">https://github.com/iame-researchCenter/PFIM</span><=
+/a></td>
+</tr>
+<tr>
+<td>NeedsCompilation:</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Citation:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/PFIM/citation.html">=
+<span class=3D"CRAN">PFIM citation info</span></a> </td>
+</tr>
+<tr>
+<td>Materials:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/PFIM/news/news.html"=
+><span class=3D"CRAN">NEWS</span></a> </td>
+</tr>
+<tr>
+<td>In&nbsp;views:</td>
+<td><a href=3D"https://cran.r-project.org/web/views/Pharmacokinetics.html">=
+<span class=3D"CRAN">Pharmacokinetics</span></a></td>
+</tr>
+<tr>
+<td>CRAN&nbsp;checks:</td>
+<td><a href=3D"https://cran.r-project.org/web/checks/check_results_PFIM.htm=
+l"><span class=3D"CRAN">PFIM results</span></a></td>
+</tr>
+</tbody></table>
+<h4>Documentation:</h4>
+<table>
+<tbody><tr>
+<td>Reference&nbsp;manual:</td>
+<td>
+ <a href=3D"https://cran.r-project.org/web/packages/PFIM/refman/PFIM.html">=
+<span class=3D"CRAN">PFIM.html</span></a> ,  <a href=3D"https://cran.r-proj=
+ect.org/web/packages/PFIM/PFIM.pdf"><span class=3D"CRAN">PFIM.pdf</span></a=
+>=20
+</td>
+</tr>
+<tr>
+<td>Vignettes:</td>
+<td>
+<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/LibraryOf=
+Models.html"><span class=3D"CRAN">Library of models</span></a> (<a href=3D"=
+https://cran.r-project.org/web/packages/PFIM/vignettes/LibraryOfModels.Rmd"=
+ type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">source</span></a=
+>, <a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Librar=
+yOfModels.R" type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">R co=
+de</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_=
+01_discrete_design.html"><span class=3D"CRAN">Design evaluation and optimiz=
+ation in discrete space</span></a> (<a href=3D"https://cran.r-project.org/w=
+eb/packages/PFIM/vignettes/Vignette_01_discrete_design.Rmd" type=3D"text/pl=
+ain; charset=3Dutf-8"><span class=3D"CRAN">source</span></a>, <a href=3D"ht=
+tps://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_01_discrete_d=
+esign.R" type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">R code</=
+span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_=
+02_continuous_design.html"><span class=3D"CRAN">Design evaluation and optim=
+ization in continuous space</span></a> (<a href=3D"https://cran.r-project.o=
+rg/web/packages/PFIM/vignettes/Vignette_02_continuous_design.Rmd" type=3D"t=
+ext/plain; charset=3Dutf-8"><span class=3D"CRAN">source</span></a>, <a href=
+=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_02_cont=
+inuous_design.R" type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">=
+R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_=
+03_covariates_analytical_pk.html"><span class=3D"CRAN">Design evaluation an=
+d optimization with covariates =E2=80=94 analytical PK model</span></a> (<a=
+ href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_03=
+_covariates_analytical_pk.Rmd" type=3D"text/plain; charset=3Dutf-8"><span c=
+lass=3D"CRAN">source</span></a>, <a href=3D"https://cran.r-project.org/web/=
+packages/PFIM/vignettes/Vignette_03_covariates_analytical_pk.R" type=3D"tex=
+t/plain; charset=3Dutf-8"><span class=3D"CRAN">R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_=
+04_tim_waterhouse_pediatric.html"><span class=3D"CRAN">Optimizing a Sparse =
+PK Design in Pediatric Patients</span></a> (<a href=3D"https://cran.r-proje=
+ct.org/web/packages/PFIM/vignettes/Vignette_04_tim_waterhouse_pediatric.Rmd=
+" type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">source</span></=
+a>, <a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vigne=
+tte_04_tim_waterhouse_pediatric.R" type=3D"text/plain; charset=3Dutf-8"><sp=
+an class=3D"CRAN">R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vignette_=
+05_gcse_pkpd.html"><span class=3D"CRAN">G-CSF PK-PD design evaluation</span=
+></a> (<a href=3D"https://cran.r-project.org/web/packages/PFIM/vignettes/Vi=
+gnette_05_gcse_pkpd.Rmd" type=3D"text/plain; charset=3Dutf-8"><span class=
+=3D"CRAN">source</span></a>, <a href=3D"https://cran.r-project.org/web/pack=
+ages/PFIM/vignettes/Vignette_05_gcse_pkpd.R" type=3D"text/plain; charset=3D=
+utf-8"><span class=3D"CRAN">R code</span></a>)<br>
+</td>
+</tr>
+</tbody></table>
+<h4>Downloads:</h4>
+<table>
+<tbody><tr>
+<td> Package&nbsp;source: </td>
+<td> <a href=3D"https://cran.r-project.org/src/contrib/PFIM_8.0.1.tar.gz"> =
+<span class=3D"CRAN"> PFIM_8.0.1.tar.gz </span> </a> </td>
+</tr>
+<tr>
+<td> Windows&nbsp;binaries: </td>
+<td> r-devel: <a href=3D"https://cran.r-project.org/bin/windows/contrib/4.7=
+/PFIM_8.0.1.zip"><span class=3D"CRAN">PFIM_8.0.1.zip</span></a>, r-release:=
+ <a href=3D"https://cran.r-project.org/bin/windows/contrib/4.6/PFIM_8.0.1.z=
+ip"><span class=3D"CRAN">PFIM_8.0.1.zip</span></a>, r-oldrel: <a href=3D"ht=
+tps://cran.r-project.org/bin/windows/contrib/4.5/PFIM_8.0.1.zip"><span clas=
+s=3D"CRAN">PFIM_8.0.1.zip</span></a> </td>
+</tr>
+<tr>
+<td> macOS&nbsp;binaries: </td>
+<td> r-release (arm64): <a href=3D"https://cran.r-project.org/bin/macosx/so=
+noma-arm64/contrib/4.6/PFIM_8.0.1.tgz"><span class=3D"CRAN">PFIM_8.0.1.tgz<=
+/span></a>, r-oldrel (arm64): <a href=3D"https://cran.r-project.org/bin/mac=
+osx/big-sur-arm64/contrib/4.5/PFIM_8.0.1.tgz"><span class=3D"CRAN">PFIM_8.0=
+.1.tgz</span></a>, r-release (x86_64): <a href=3D"https://cran.r-project.or=
+g/bin/macosx/big-sur-x86_64/contrib/4.6/PFIM_8.0.1.tgz"><span class=3D"CRAN=
+">PFIM_8.0.1.tgz</span></a>, r-oldrel (x86_64): <a href=3D"https://cran.r-p=
+roject.org/bin/macosx/big-sur-x86_64/contrib/4.5/PFIM_8.0.1.tgz"><span clas=
+s=3D"CRAN">PFIM_8.0.1.tgz</span></a> </td>
+</tr>
+<tr>
+<td> Old&nbsp;sources: </td>
+<td> <a href=3D"https://cran.r-project.org/src/contrib/Archive/PFIM"> <span=
+ class=3D"CRAN"> PFIM archive </span> </a> </td>
+</tr>
+</tbody></table>
+<h4>Linking:</h4>
+<p>Please use the canonical form
+<a href=3D"https://cran.r-project.org/package=3DPFIM"><span class=3D"CRAN">=
+<samp>https://CRAN.R-project.org/package=3DPFIM</samp></span></a>
+to link to this page.</p>
+</div>
+
+
+</body></html>
+------MultipartBoundary--gK528pZVKBid78bk3EaB9eH38sO3QydfYJTSGiKBxj----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cran.r-project.org/web/orcid.svg
+
+<?xml version=3D"1.0" encoding=3D"utf-8"?>
+<!-- Generator: Adobe Illustrator 19.1.0, SVG Export Plug-In . SVG Version:=
+ 6.00 Build 0)  -->
+<svg version=3D"1.1" id=3D"Layer_1" xmlns=3D"http://www.w3.org/2000/svg" xm=
+lns:xlink=3D"http://www.w3.org/1999/xlink" x=3D"0px" y=3D"0px"
+	 viewBox=3D"0 0 256 256" style=3D"enable-background:new 0 0 256 256;" xml:=
+space=3D"preserve">
+<style type=3D"text/css">
+	.st0{fill:#A6CE39;}
+	.st1{fill:#FFFFFF;}
+</style>
+<path class=3D"st0" d=3D"M256,128c0,70.7-57.3,128-128,128C57.3,256,0,198.7,=
+0,128C0,57.3,57.3,0,128,0C198.7,0,256,57.3,256,128z"/>
+<g>
+	<path class=3D"st1" d=3D"M86.3,186.2H70.9V79.1h15.4v48.4V186.2z"/>
+	<path class=3D"st1" d=3D"M108.9,79.1h41.6c39.6,0,57,28.3,57,53.6c0,27.5-21=
+.5,53.6-56.8,53.6h-41.8V79.1z M124.3,172.4h24.5
+		c34.9,0,42.9-26.5,42.9-39.7c0-21.5-13.7-39.7-43.7-39.7h-23.7V172.4z"/>
+	<path class=3D"st1" d=3D"M88.7,56.8c0,5.5-4.5,10.1-10.1,10.1c-5.6,0-10.1-4=
+.6-10.1-10.1c0-5.6,4.5-10.1,10.1-10.1
+		C84.2,46.7,88.7,51.3,88.7,56.8z"/>
+</g>
+</svg>
+------MultipartBoundary--gK528pZVKBid78bk3EaB9eH38sO3QydfYJTSGiKBxj----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cran.r-project.org/web/CRAN_web.css
+
+@charset "utf-8";
+
+body { background: white; color: black; }
+
+h1 { background: white; color: rgb(140, 140, 140); font-family: monospace; =
+font-size: x-large; text-align: center; }
+
+h2 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+font-size: large; }
+
+h3, h4, h5 { background: white; color: rgb(102, 102, 102); font-family: mon=
+ospace; }
+
+a { background: white; color: blue; }
+
+em.navigation { font-weight: bold; font-style: normal; background: white; c=
+olor: rgb(102, 102, 102); font-family: monospace; }
+
+img.toplogo { vertical-align: middle; }
+
+span.check_ok { color: black; text-decoration: underline; }
+
+span.check_ko { background: rgb(244, 60, 75); font-weight: bold; color: whi=
+te; padding: 1px 5px; text-decoration: underline; }
+
+span.check_yo { color: rgb(232, 212, 0); text-decoration: underline; }
+
+span.R_base { color: rgb(73, 82, 105); text-decoration: underline; }
+
+span.CRAN { color: rgb(39, 109, 195); text-decoration: underline; }
+
+span.BioC { color: rgb(135, 177, 63); text-decoration: underline; }
+
+span.GitHub { color: rgb(31, 136, 61); text-decoration: underline; }
+
+span.Rforge { color: rgb(189, 103, 152); text-decoration: underline; }
+
+span.Ohat { color: rgb(196, 86, 19); text-decoration: underline; }
+
+span.Gcode { color: rgb(169, 124, 26); text-decoration: underline; }
+
+span.acronym { font-size: small; }
+
+span.env { font-family: monospace; }
+
+span.file { font-family: monospace; }
+
+span.option { font-family: monospace; }
+
+span.pkg { font-weight: bold; }
+
+span.samp { font-family: monospace; }
+
+td.r { text-align: right; }
+
+td.check_yo { background-color: rgb(247, 168, 69); }
+
+td.check_yo > a { background: rgb(247, 168, 69); font-weight: bold; color: =
+black; }
+
+td.check_ko { background-color: rgb(244, 60, 75); }
+
+td.check_ko > a { background: rgb(244, 60, 75); font-weight: bold; color: w=
+hite; }
+
+td.check_ok { background-color: white; }
+
+td.check_ok > a { background: white; color: black; }
+------MultipartBoundary--gK528pZVKBid78bk3EaB9eH38sO3QydfYJTSGiKBxj----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-a5b2ac5b-f184-45d7-8483-e0cb1827cbb4@mhtml.blink
+
+@charset "utf-8";
+
+table td { vertical-align: top; }
+------MultipartBoundary--gK528pZVKBid78bk3EaB9eH38sO3QydfYJTSGiKBxj------

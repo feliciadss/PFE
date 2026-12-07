@@ -1,0 +1,436 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://cran.r-project.org/web/packages/rvinecopulib/index.html
+Subject: CRAN: Package rvinecopulib
+Date: Mon, 07 Dec 2026 21:02:33 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--N0Iz1rx8jGbFu3u8hJ0oqoS0WHl3pAGZ4Qs4WyRzMR----"
+
+
+------MultipartBoundary--N0Iz1rx8jGbFu3u8hJ0oqoS0WHl3pAGZ4Qs4WyRzMR----
+Content-Type: text/html
+Content-ID: <frame-D1FD0F493E079B713F62975C503CE1C8@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cran.r-project.org/web/packages/rvinecopulib/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-d3cf4048-3700-463b-9db3-e6bc7d6a2ca1@mhtml.blink" />
+<title>CRAN: Package rvinecopulib</title>
+<link rel=3D"canonical" href=3D"https://cran.r-project.org/package=3Drvinec=
+opulib">
+<link rel=3D"stylesheet" type=3D"text/css" href=3D"https://cran.r-project.o=
+rg/web/CRAN_web.css">
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0, user-scalable=3Dyes">
+<meta name=3D"citation_title" content=3D"High Performance Algorithms for Vi=
+ne Copula Modeling [R package rvinecopulib version 1.0.0.1.0]">
+<meta name=3D"citation_author1" content=3D"Thomas Nagler">
+<meta name=3D"citation_author2" content=3D"Thibault Vatter">
+<meta name=3D"citation_publication_date" content=3D"2026-09-20">
+<meta name=3D"citation_public_url" content=3D"https://CRAN.R-project.org/pa=
+ckage=3Drvinecopulib">
+<meta name=3D"DC.identifier" content=3D"https://CRAN.R-project.org/package=
+=3Drvinecopulib">
+<meta name=3D"DC.publisher" content=3D"Comprehensive R Archive Network (CRA=
+N)">
+<meta name=3D"twitter:card" content=3D"summary">
+<meta property=3D"og:title" content=3D"rvinecopulib: High Performance Algor=
+ithms for Vine Copula Modeling">
+<meta property=3D"og:description" content=3D"Provides an interface to 'vine=
+copulib', a C++ library for vine copula modeling. The 'rvinecopulib' packag=
+e implements the core features of the popular 'VineCopula' package, in part=
+icular inference algorithms for both vine copula and bivariate copula model=
+s. Advantages over 'VineCopula' are a sleeker and more modern API, improved=
+ performances, especially in high dimensions, nonparametric and multi-param=
+eter families, and the ability to model discrete variables. The 'rvinecopul=
+ib' package includes 'vinecopulib' as header-only C++ library (currently ve=
+rsion 1.0.0). Thus users do not need to install 'vinecopulib' itself in ord=
+er to use 'rvinecopulib'. Since their initial releases, 'vinecopulib' is li=
+censed under the MIT License, and 'rvinecopulib' is licensed under the GNU =
+GPL version 3.">
+<meta property=3D"og:image" content=3D"https://CRAN.R-project.org/CRANlogo.=
+png">
+<meta property=3D"og:type" content=3D"website">
+<meta property=3D"og:url" content=3D"https://CRAN.R-project.org/package=3Dr=
+vinecopulib">
+
+</head>
+<body>
+<div class=3D"container">
+<h2>rvinecopulib: High Performance Algorithms for Vine Copula Modeling</h2>
+<p>Provides an interface to 'vinecopulib', a C++ library for vine=20
+ copula modeling. The 'rvinecopulib' package implements the core features o=
+f the
+ popular 'VineCopula' package, in particular inference algorithms for both =
+vine=20
+ copula and bivariate copula models. Advantages over 'VineCopula' are a sle=
+eker=20
+ and more modern API, improved performances, especially in high dimensions,=
+=20
+ nonparametric and multi-parameter families, and the ability to model discr=
+ete=20
+ variables. The 'rvinecopulib' package includes 'vinecopulib' as header-onl=
+y=20
+ C++ library (currently version 1.0.0). Thus users do not need to install
+ 'vinecopulib' itself in order to use 'rvinecopulib'. Since their initial=
+=20
+ releases, 'vinecopulib' is licensed under the MIT License, and 'rvinecopul=
+ib'=20
+ is licensed under the GNU GPL version 3.</p>
+<table>
+<tbody><tr>
+<td>Version:</td>
+<td>1.0.0.1.0</td>
+</tr>
+<tr>
+<td>Depends:</td>
+<td>R (=E2=89=A5 4.3.0)</td>
+</tr>
+<tr>
+<td>Imports:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/assertthat/index.htm=
+l"><span class=3D"CRAN">assertthat</span></a>, <a href=3D"https://cran.r-pr=
+oject.org/doc/manuals/r-patched/packages/graphics/refman/graphics.html" tar=
+get=3D"_top"><span class=3D"R_base">graphics</span></a>, <a href=3D"https:/=
+/cran.r-project.org/doc/manuals/r-patched/packages/grDevices/refman/grDevic=
+es.html" target=3D"_top"><span class=3D"R_base">grDevices</span></a>, <a hr=
+ef=3D"https://cran.r-project.org/web/packages/kde1d/index.html"><span class=
+=3D"CRAN">kde1d</span></a> (=E2=89=A5 1.1.0), <a href=3D"https://cran.r-pro=
+ject.org/web/packages/lattice/index.html"><span class=3D"CRAN">lattice</spa=
+n></a>, <a href=3D"https://cran.r-project.org/web/packages/Rcpp/index.html"=
+><span class=3D"CRAN">Rcpp</span></a> (=E2=89=A5 0.12.12), <a href=3D"https=
+://cran.r-project.org/doc/manuals/r-patched/packages/stats/refman/stats.htm=
+l" target=3D"_top"><span class=3D"R_base">stats</span></a>, <a href=3D"http=
+s://cran.r-project.org/doc/manuals/r-patched/packages/utils/refman/utils.ht=
+ml" target=3D"_top"><span class=3D"R_base">utils</span></a></td>
+</tr>
+<tr>
+<td>LinkingTo:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/BH/index.html"><span=
+ class=3D"CRAN">BH</span></a> (=E2=89=A5 1.75.0-0), <a href=3D"https://cran=
+.r-project.org/web/packages/Rcpp/index.html"><span class=3D"CRAN">Rcpp</spa=
+n></a>, <a href=3D"https://cran.r-project.org/web/packages/RcppEigen/index.=
+html"><span class=3D"CRAN">RcppEigen</span></a>, <a href=3D"https://cran.r-=
+project.org/web/packages/RcppThread/index.html"><span class=3D"CRAN">RcppTh=
+read</span></a> (=E2=89=A5 2.1.2), <a href=3D"https://cran.r-project.org/we=
+b/packages/wdm/index.html"><span class=3D"CRAN">wdm</span></a> (=E2=89=A5 0=
+.3.0)</td>
+</tr>
+<tr>
+<td>Suggests:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/igraph/index.html"><=
+span class=3D"CRAN">igraph</span></a>, <a href=3D"https://cran.r-project.or=
+g/web/packages/ggplot2/index.html"><span class=3D"CRAN">ggplot2</span></a>,=
+ <a href=3D"https://cran.r-project.org/web/packages/ggraph/index.html"><spa=
+n class=3D"CRAN">ggraph</span></a>, <a href=3D"https://cran.r-project.org/w=
+eb/packages/knitr/index.html"><span class=3D"CRAN">knitr</span></a>, <a hre=
+f=3D"https://cran.r-project.org/web/packages/rmarkdown/index.html"><span cl=
+ass=3D"CRAN">rmarkdown</span></a>, <a href=3D"https://cran.r-project.org/we=
+b/packages/testthat/index.html"><span class=3D"CRAN">testthat</span></a>, <=
+a href=3D"https://cran.r-project.org/web/packages/univariateML/index.html">=
+<span class=3D"CRAN">univariateML</span></a> (=E2=89=A5 1.5.0)</td>
+</tr>
+<tr>
+<td>Published:</td>
+<td>2026-09-20</td>
+</tr>
+<tr>
+<td>DOI:</td>
+<td><a href=3D"https://doi.org/10.32614/CRAN.package.rvinecopulib">10.32614=
+/CRAN.package.rvinecopulib</a></td>
+</tr>
+<tr>
+<td>Author:</td>
+<td>Thomas Nagler [aut, cre],
+  Thibault Vatter [aut]</td>
+</tr>
+<tr>
+<td>Maintainer:</td>
+<td>Thomas Nagler  &lt;info at vinecopulib.org&gt;</td>
+</tr>
+<tr>
+<td>BugReports:</td>
+<td><a href=3D"https://github.com/vinecopulib/rvinecopulib/issues" target=
+=3D"_top"><span class=3D"GitHub">https://github.com/vinecopulib/rvinecopuli=
+b/issues</span></a></td>
+</tr>
+<tr>
+<td>License:</td>
+<td><a href=3D"https://cran.r-project.org/web/licenses/GPL-3"><span class=
+=3D"CRAN">GPL-3</span></a> | file <a href=3D"https://cran.r-project.org/web=
+/packages/rvinecopulib/LICENSE"><span class=3D"CRAN">LICENSE</span></a></td=
+>
+</tr>
+<tr>
+<td>URL:</td>
+<td><a href=3D"https://vinecopulib.github.io/rvinecopulib/" target=3D"_top"=
+><span class=3D"GitHub">https://vinecopulib.github.io/rvinecopulib/</span><=
+/a></td>
+</tr>
+<tr>
+<td>NeedsCompilation:</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>SystemRequirements:</td>
+<td>C++17</td>
+</tr>
+<tr>
+<td>Materials:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/readme/=
+README.html"><span class=3D"CRAN">README</span></a>, <a href=3D"https://cra=
+n.r-project.org/web/packages/rvinecopulib/news/news.html"><span class=3D"CR=
+AN">NEWS</span></a> </td>
+</tr>
+<tr>
+<td>CRAN&nbsp;checks:</td>
+<td><a href=3D"https://cran.r-project.org/web/checks/check_results_rvinecop=
+ulib.html"><span class=3D"CRAN">rvinecopulib results</span></a></td>
+</tr>
+</tbody></table>
+<h4>Documentation:</h4>
+<table>
+<tbody><tr>
+<td>Reference&nbsp;manual:</td>
+<td>
+ <a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/refman/rvi=
+necopulib.html"><span class=3D"CRAN">rvinecopulib.html</span></a> ,  <a hre=
+f=3D"https://cran.r-project.org/web/packages/rvinecopulib/rvinecopulib.pdf"=
+><span class=3D"CRAN">rvinecopulib.pdf</span></a>=20
+</td>
+</tr>
+<tr>
+<td>Vignettes:</td>
+<td>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/b=
+ivariate-copulas.html"><span class=3D"CRAN">Bivariate copula models</span><=
+/a> (<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignet=
+tes/bivariate-copulas.Rmd" type=3D"text/plain; charset=3Dutf-8"><span class=
+=3D"CRAN">source</span></a>, <a href=3D"https://cran.r-project.org/web/pack=
+ages/rvinecopulib/vignettes/bivariate-copulas.R" type=3D"text/plain; charse=
+t=3Dutf-8"><span class=3D"CRAN">R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/c=
+onditional-simulation.html"><span class=3D"CRAN">Conditional simulation and=
+ Rosenblatt transforms</span></a> (<a href=3D"https://cran.r-project.org/we=
+b/packages/rvinecopulib/vignettes/conditional-simulation.Rmd" type=3D"text/=
+plain; charset=3Dutf-8"><span class=3D"CRAN">source</span></a>, <a href=3D"=
+https://cran.r-project.org/web/packages/rvinecopulib/vignettes/conditional-=
+simulation.R" type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">R c=
+ode</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/d=
+iscrete-data.html"><span class=3D"CRAN">Discrete, mixed, and zero-inflated =
+data</span></a> (<a href=3D"https://cran.r-project.org/web/packages/rvineco=
+pulib/vignettes/discrete-data.Rmd" type=3D"text/plain; charset=3Dutf-8"><sp=
+an class=3D"CRAN">source</span></a>, <a href=3D"https://cran.r-project.org/=
+web/packages/rvinecopulib/vignettes/discrete-data.R" type=3D"text/plain; ch=
+arset=3Dutf-8"><span class=3D"CRAN">R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/g=
+etting-started.html"><span class=3D"CRAN">Getting started with rvinecopulib=
+</span></a> (<a href=3D"https://cran.r-project.org/web/packages/rvinecopuli=
+b/vignettes/getting-started.Rmd" type=3D"text/plain; charset=3Dutf-8"><span=
+ class=3D"CRAN">source</span></a>, <a href=3D"https://cran.r-project.org/we=
+b/packages/rvinecopulib/vignettes/getting-started.R" type=3D"text/plain; ch=
+arset=3Dutf-8"><span class=3D"CRAN">R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/l=
+ikelihood-inference.html"><span class=3D"CRAN">Scores, Hessians, and varyin=
+g parameters</span></a> (<a href=3D"https://cran.r-project.org/web/packages=
+/rvinecopulib/vignettes/likelihood-inference.Rmd" type=3D"text/plain; chars=
+et=3Dutf-8"><span class=3D"CRAN">source</span></a>, <a href=3D"https://cran=
+.r-project.org/web/packages/rvinecopulib/vignettes/likelihood-inference.R" =
+type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">R code</span></a>=
+)<br>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/m=
+arginal-models.html"><span class=3D"CRAN">Marginal models</span></a> (<a hr=
+ef=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/margin=
+al-models.Rmd" type=3D"text/plain; charset=3Dutf-8"><span class=3D"CRAN">so=
+urce</span></a>, <a href=3D"https://cran.r-project.org/web/packages/rvineco=
+pulib/vignettes/marginal-models.R" type=3D"text/plain; charset=3Dutf-8"><sp=
+an class=3D"CRAN">R code</span></a>)<br>
+<a href=3D"https://cran.r-project.org/web/packages/rvinecopulib/vignettes/v=
+ine-copula-models.html"><span class=3D"CRAN">Vine copula models and structu=
+res</span></a> (<a href=3D"https://cran.r-project.org/web/packages/rvinecop=
+ulib/vignettes/vine-copula-models.Rmd" type=3D"text/plain; charset=3Dutf-8"=
+><span class=3D"CRAN">source</span></a>, <a href=3D"https://cran.r-project.=
+org/web/packages/rvinecopulib/vignettes/vine-copula-models.R" type=3D"text/=
+plain; charset=3Dutf-8"><span class=3D"CRAN">R code</span></a>)<br>
+</td>
+</tr>
+</tbody></table>
+<h4>Downloads:</h4>
+<table>
+<tbody><tr>
+<td> Package&nbsp;source: </td>
+<td> <a href=3D"https://cran.r-project.org/src/contrib/rvinecopulib_1.0.0.1=
+.0.tar.gz"> <span class=3D"CRAN"> rvinecopulib_1.0.0.1.0.tar.gz </span> </a=
+> </td>
+</tr>
+<tr>
+<td> Windows&nbsp;binaries: </td>
+<td> r-devel: <a href=3D"https://cran.r-project.org/bin/windows/contrib/4.7=
+/rvinecopulib_1.0.0.1.0.zip"><span class=3D"CRAN">rvinecopulib_1.0.0.1.0.zi=
+p</span></a>, r-release: <a href=3D"https://cran.r-project.org/bin/windows/=
+contrib/4.6/rvinecopulib_1.0.0.1.0.zip"><span class=3D"CRAN">rvinecopulib_1=
+.0.0.1.0.zip</span></a>, r-oldrel: <a href=3D"https://cran.r-project.org/bi=
+n/windows/contrib/4.5/rvinecopulib_1.0.0.1.0.zip"><span class=3D"CRAN">rvin=
+ecopulib_1.0.0.1.0.zip</span></a> </td>
+</tr>
+<tr>
+<td> macOS&nbsp;binaries: </td>
+<td> r-release (arm64): <a href=3D"https://cran.r-project.org/bin/macosx/so=
+noma-arm64/contrib/4.6/rvinecopulib_1.0.0.1.0.tgz"><span class=3D"CRAN">rvi=
+necopulib_1.0.0.1.0.tgz</span></a>, r-oldrel (arm64): <a href=3D"https://cr=
+an.r-project.org/bin/macosx/big-sur-arm64/contrib/4.5/rvinecopulib_1.0.0.1.=
+0.tgz"><span class=3D"CRAN">rvinecopulib_1.0.0.1.0.tgz</span></a>, r-releas=
+e (x86_64): <a href=3D"https://cran.r-project.org/bin/macosx/big-sur-x86_64=
+/contrib/4.6/rvinecopulib_1.0.0.1.0.tgz"><span class=3D"CRAN">rvinecopulib_=
+1.0.0.1.0.tgz</span></a>, r-oldrel (x86_64): <a href=3D"https://cran.r-proj=
+ect.org/bin/macosx/big-sur-x86_64/contrib/4.5/rvinecopulib_1.0.0.1.0.tgz"><=
+span class=3D"CRAN">rvinecopulib_1.0.0.1.0.tgz</span></a> </td>
+</tr>
+<tr>
+<td> Old&nbsp;sources: </td>
+<td> <a href=3D"https://cran.r-project.org/src/contrib/Archive/rvinecopulib=
+"> <span class=3D"CRAN"> rvinecopulib archive </span> </a> </td>
+</tr>
+</tbody></table>
+<h4>Reverse dependencies:</h4>
+<table>
+<tbody><tr>
+<td>Reverse&nbsp;depends:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/CopulaInference/inde=
+x.html"><span class=3D"CRAN">CopulaInference</span></a>, <a href=3D"https:/=
+/cran.r-project.org/web/packages/svines/index.html"><span class=3D"CRAN">sv=
+ines</span></a></td>
+</tr>
+<tr>
+<td>Reverse&nbsp;imports:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/copulaboost/index.ht=
+ml"><span class=3D"CRAN">copulaboost</span></a>, <a href=3D"https://cran.r-=
+project.org/web/packages/copulareg/index.html"><span class=3D"CRAN">copular=
+eg</span></a>, <a href=3D"https://cran.r-project.org/web/packages/covsim/in=
+dex.html"><span class=3D"CRAN">covsim</span></a>, <a href=3D"https://cran.r=
+-project.org/web/packages/depCensoring/index.html"><span class=3D"CRAN">dep=
+Censoring</span></a>, <a href=3D"https://cran.r-project.org/web/packages/Lo=
+gisticCopula/index.html"><span class=3D"CRAN">LogisticCopula</span></a>, <a=
+ href=3D"https://cran.r-project.org/web/packages/portvine/index.html"><span=
+ class=3D"CRAN">portvine</span></a>, <a href=3D"https://cran.r-project.org/=
+web/packages/S4DM/index.html"><span class=3D"CRAN">S4DM</span></a>, <a href=
+=3D"https://cran.r-project.org/web/packages/simIReff/index.html"><span clas=
+s=3D"CRAN">simIReff</span></a>, <a href=3D"https://cran.r-project.org/web/p=
+ackages/Surrogate/index.html"><span class=3D"CRAN">Surrogate</span></a>, <a=
+ href=3D"https://cran.r-project.org/web/packages/tscopula/index.html"><span=
+ class=3D"CRAN">tscopula</span></a>, <a href=3D"https://cran.r-project.org/=
+web/packages/vinereg/index.html"><span class=3D"CRAN">vinereg</span></a></t=
+d>
+</tr>
+<tr>
+<td>Reverse&nbsp;linking&nbsp;to:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/portvine/index.html"=
+><span class=3D"CRAN">portvine</span></a>, <a href=3D"https://cran.r-projec=
+t.org/web/packages/svines/index.html"><span class=3D"CRAN">svines</span></a=
+>, <a href=3D"https://cran.r-project.org/web/packages/vinereg/index.html"><=
+span class=3D"CRAN">vinereg</span></a></td>
+</tr>
+<tr>
+<td>Reverse&nbsp;suggests:</td>
+<td><a href=3D"https://cran.r-project.org/web/packages/lepidoptera/index.ht=
+ml"><span class=3D"CRAN">lepidoptera</span></a>, <a href=3D"https://www.bio=
+conductor.org/packages/release/bioc/html/scDesign3.html" target=3D"_top"><s=
+pan class=3D"BioC">scDesign3</span></a></td>
+</tr>
+</tbody></table>
+<h4>Linking:</h4>
+<p>Please use the canonical form
+<a href=3D"https://cran.r-project.org/package=3Drvinecopulib"><span class=
+=3D"CRAN"><samp>https://CRAN.R-project.org/package=3Drvinecopulib</samp></s=
+pan></a>
+to link to this page.</p>
+</div>
+
+
+</body></html>
+------MultipartBoundary--N0Iz1rx8jGbFu3u8hJ0oqoS0WHl3pAGZ4Qs4WyRzMR----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cran.r-project.org/web/CRAN_web.css
+
+@charset "utf-8";
+
+body { background: white; color: black; }
+
+h1 { background: white; color: rgb(140, 140, 140); font-family: monospace; =
+font-size: x-large; text-align: center; }
+
+h2 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+font-size: large; }
+
+h3, h4, h5 { background: white; color: rgb(102, 102, 102); font-family: mon=
+ospace; }
+
+a { background: white; color: blue; }
+
+em.navigation { font-weight: bold; font-style: normal; background: white; c=
+olor: rgb(102, 102, 102); font-family: monospace; }
+
+img.toplogo { vertical-align: middle; }
+
+span.check_ok { color: black; text-decoration: underline; }
+
+span.check_ko { background: rgb(244, 60, 75); font-weight: bold; color: whi=
+te; padding: 1px 5px; text-decoration: underline; }
+
+span.check_yo { color: rgb(232, 212, 0); text-decoration: underline; }
+
+span.R_base { color: rgb(73, 82, 105); text-decoration: underline; }
+
+span.CRAN { color: rgb(39, 109, 195); text-decoration: underline; }
+
+span.BioC { color: rgb(135, 177, 63); text-decoration: underline; }
+
+span.GitHub { color: rgb(31, 136, 61); text-decoration: underline; }
+
+span.Rforge { color: rgb(189, 103, 152); text-decoration: underline; }
+
+span.Ohat { color: rgb(196, 86, 19); text-decoration: underline; }
+
+span.Gcode { color: rgb(169, 124, 26); text-decoration: underline; }
+
+span.acronym { font-size: small; }
+
+span.env { font-family: monospace; }
+
+span.file { font-family: monospace; }
+
+span.option { font-family: monospace; }
+
+span.pkg { font-weight: bold; }
+
+span.samp { font-family: monospace; }
+
+td.r { text-align: right; }
+
+td.check_yo { background-color: rgb(247, 168, 69); }
+
+td.check_yo > a { background: rgb(247, 168, 69); font-weight: bold; color: =
+black; }
+
+td.check_ko { background-color: rgb(244, 60, 75); }
+
+td.check_ko > a { background: rgb(244, 60, 75); font-weight: bold; color: w=
+hite; }
+
+td.check_ok { background-color: white; }
+
+td.check_ok > a { background: white; color: black; }
+------MultipartBoundary--N0Iz1rx8jGbFu3u8hJ0oqoS0WHl3pAGZ4Qs4WyRzMR----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-d3cf4048-3700-463b-9db3-e6bc7d6a2ca1@mhtml.blink
+
+@charset "utf-8";
+
+table td { vertical-align: top; }
+------MultipartBoundary--N0Iz1rx8jGbFu3u8hJ0oqoS0WHl3pAGZ4Qs4WyRzMR------

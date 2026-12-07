@@ -1,0 +1,8 @@
+copulas
+https://www.youtube.com/watch?v=b6aZJuwE3Cs
+
+forest plots
+
+two one sided test
+
+fisher matrix, power, tests, sd
