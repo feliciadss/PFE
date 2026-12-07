@@ -1,0 +1,86 @@
+Yes, they propose a study-planning method. Fisher information, copulas, and equivalence tests already existed. The contribution is to extend PFIM to account for the distribution of future patients’ covariates and use the resulting precision estimates to answer a practical question: How many patients, with this sampling schedule and population mix, would give us an 80% chance of showing that a covariate effect exceeds a relevance margin? They check whether this faster calculation agrees with the results of repeatedly simulating and refitting full trials.
+
+1) Abstract, Motivations 
+Scientific problem :  Patients differ in how they handle a drug. Population PK models use covariates to explain some of those differences.
+Define what counts as a useful answer. An effect can differ from zero and still be small enough to fall within prespecified clinical margins. The distinction gives the paper a reason to study power for relevance, alongside power for significance.
+Turn interpretation into a planning problem. The number of subjects, sampling times, and mix of patient profiles influence the precision of the future estimate. Can we predict that precision before recruitment?
+Identify the methodological gap. Full trial simulations can answer the question but require repeated model fitting. Fisher information offers a faster route, and the authors want it to reflect the distribution of covariates when future patients’ values are unknown.
+State the contribution and give a roadmap. The authors announce the three covariate approaches, the power calculations, the controlled simulation study, and the cabozantinib application.
+
+
+2) Method
+Subsection	How the authors write it
+2.1 Design and nonlinear mixed-effects model	They start with one subject. They define that person’s sampling times and doses, concentration observations, covariates, and random effects. Then they define the design for the whole study. That order helps you see what varies by subject and what is shared across the population.
+2.2 Fisher information with covariates	They begin with information conditional on a given covariate profile. Then they tackle the planning problem: the future profiles are unknown, so they average information over a target covariate distribution. This is where observed data, independent draws, and copula-based draws enter.
+2.3 Standard errors and confidence intervals for ratios	They move from the precision of a model coefficient to the precision of a quantity you can interpret. For example, what is the ratio of typical clearances at two specified covariate values, and how wide is its confidence interval?
+2.4 Power and number of subjects needed	They give significance, non-relevance, and relevance their own subsections. For each, they define the hypothesis, specify the rule for rejecting it, and derive power and sample size.
+
+One way to evaluate a proposed study is to simulate the entire trial many times. For each simulated trial, you generate patient profiles and drug concentrations, fit the model, and record whether the test reaches the conclusion you’re interested in. The fraction of trials that reach that conclusion estimates the power. Repeatedly fitting a nonlinear mixed-effects model can be computationally expensive.
+
+The authors use the Fisher information matrix to predict how precisely the parameters can be estimated under a proposed study design. Its inverse approximates the covariance matrix of the parameter estimates. The square roots of the diagonal entries give the predicted standard errors. From those, the authors can estimate how wide the confidence intervals will tend to be and how often a future study would reach a given conclusion under the assumed effect.
+
+
+3) Testing
+	Simple simulation example
+Set up the problem	Describe the source of the covariate data, the one-compartment PK model, and the six scenarios formed by varying the design and between-person variability.	Describe the covariate data and designs from ten studies, then explain how the original population PK model was simplified.
+Make a Fisher prediction	Use each of the three covariate approaches to predict precision and power.	Use the observed covariate profiles to predict precision, power, and required sample sizes for the more complex model.
+Build a benchmark	Simulate full concentration datasets and refit the model to each one.	Repeat the simulate-and-refit workflow for the cabozantinib application.
+Present the results	Report estimation accuracy, uncertainty, forest plots, and power, in that order.	Follow almost exactly the same order, then show selected sample-size calculations.
+
+4) Application
+
+In every scenario, half the participants receive a single 100 mg IV dose and half receive 250 mg.
+
+FIM stands for Fisher Information Matrix. It measures how much information the data are expected to provide about the model’s unknown parameters.
+
+In the paper, \(\mathrm{FIM}(z_i)\) is the information expected from one patient with covariate profile \(z_i\), given their planned dose and sampling times. For example, if changing the weight-effect coefficient noticeably changes the predicted concentrations at those times, the measurements can help estimate that coefficient. If the change is hard to distinguish from noise or from changes in other parameters, the coefficient is harder to estimate precisely.
+
+It’s a matrix because the study estimates several parameters together. Once the authors combine the patient-level information into a study-level FIM, they invert it. The square root of a diagonal entry of the inverse gives the approximate standard error for the corresponding parameter.
+
+
+5) Coinclusion, discussion
+Across the scenarios they studied, the Fisher approach generally predicted standard errors and power close to those obtained from full trial simulations. The three approaches to representing patient profiles gave similar results in their simulation study. The authors also applied the method to a cabozantinib pharmacokinetic model with 27 relationships between covariates and model parameters, where the predicted uncertainty was again close to that obtained from full simulations.
+
+The method can therefore help answer a question like “How many people would we need for an 80% chance of concluding that this effect is clinically relevant?” The answer is conditional on the assumed effect size, patient population, sampling schedule, and between-person variability. If a subgroup turns out to be rarer than expected, for example, the study may have less power to assess the effect associated with that subgroup
+The discussion moves from findings to conditions for using them. The authors first explain where Fisher agreed with the simulations and where estimation was harder. They then discuss why the three covariate approaches performed similarly in their example, and why stronger or differently structured dependence could matter elsewhere. Finally, they address the main practical limitation: you need plausible assumptions about the future population and the PK model to make the prediction. They end by considering uses such as evaluating more candidate designs or updating assumptions during a study.
+
+
+
+
+| Ref. | What it covers and how it connects to this paper |
+|---|---|
+| **1. Mould & Upton** | Introduction to population modelling and simulation in drug development. Background for the mixed-effects framework. |
+| **2. Marier et al.** | Forest plots for covariate effects and the `coveffectsplot` package. Background for displaying ratios and confidence intervals. |
+| **3. FDA guidance** | Population PK guidance. Provides the regulatory context for presenting and interpreting covariate effects. |
+| **4. Menon-Andersen et al.** | Visual presentation of PK information for dosing decisions in drug labels. Explains the practical interest in interpretable effect sizes. |
+| **5. Schuirmann** | Two one-sided tests, or TOST, for equivalence. The basis for the paper’s confidence-interval rule for non-relevance. |
+| **6. Sanghavi et al.** | Practical considerations for covariate modelling. Supports the use of trial simulation when planning to estimate covariate effects. |
+| **7. Atkinson et al.** | Textbook on optimal experimental design. General foundation for evaluating designs with information matrices. |
+| **8. Mentré et al.** | Optimal design for random-effects regression. Methodological foundation for approximating Fisher information by linearization. |
+| **9. Strömberg et al.** | Compares Fisher approximation methods in population optimal design. Background for how approximation choice affects design evaluation. |
+| **10. Mentré et al.** | Industry survey on design tools. Identifies the need to account for covariate distributions, especially continuous ones. |
+| **11. Retout et al.** | Design optimization and Wald-test power for binary covariates in nonlinear mixed-effects models. Direct precursor to the significance-power calculation. |
+| **12. Nguyen et al.** | Design evaluation in crossover PK studies using nonlinear mixed-effects models. Another precursor for design and power calculations. |
+| **13. Dumont et al.** | Describes PFIM 4.0, an earlier design tool that handled discrete covariates. |
+| **14. Mentré et al., PFIM 6.1** | The R package version that the authors extended for this work. |
+| **15. Nyberg et al.** | Describes an expanded version of PopED. Used to place PFIM alongside existing design software. |
+| **16. Foracchia et al.** | Earlier description of PopED for population kinetic design. Background on an alternative implementation. |
+| **17. Bauer et al.** | Tutorial on NONMEM’s `$DESIGN` feature. Another existing design tool discussed for comparison. |
+| **18. Retout & Mentré** | Earlier extensions of Fisher calculations in population PK. Methodological precedent for averaging information over covariates. |
+| **19. Zwep et al.** | Copula-based virtual-patient simulation. The authors used the accompanying code to fit their copula approach. |
+| **20. Nguyen et al.** | Published population PK analysis of cabozantinib across cancer types. Source of the application’s original model, parameter values, and clinical-study context. |
+| **21. Geenens** | Copulas for discrete random vectors. Background for the difficulties of representing discrete covariates jointly. |
+| **22. Philipp et al.** | Model-based bioequivalence in sparse PK studies, comparing model selection and averaging. Cited for interval calculations that propagate parameter uncertainty. |
+| **23. Guhl et al.** | Effects of model misspecification on model-based PK tests. Also cited for interval calculations based on parameter uncertainty. |
+| **24. University of Maryland tutorial** | Source of the covariate records and original sampling design for the simple IV example. |
+| **25. Nagler & Vatter** | `rvinecopulib`, the software used to fit the vine copulas. |
+| **26. Monolix** | Software used to estimate nonlinear mixed-effects model parameters in the simulation workflow. |
+| **27. Simulx** | Software used to generate synthetic PK observations in the application workflow. |
+| **28. Philipp et al.** | Compares covariate-model building strategies and their impact on clinical relevance assessments. Shows why relevance is a separate evaluation target. |
+| **29. Jonsson & Nyberg** | Interpretation of forest plots. Informs the discussion about which sources of variability the plots should represent. |
+| **30. Guo et al.** | Model-based copula generation of realistic adult populations. Discussed as further work on realistic mixed covariate profiles. |
+| **31. Dodds et al.** | Robust population PK design under parameter uncertainty. Gives a precedent for averaging design criteria over uncertain inputs. |
+| **32. Foo et al.** | Comparison of robust D-optimality criteria. Further background on design under parameter uncertainty. |
+| **33. Loingeville et al.** | Robust longitudinal count-data design under parameter and model uncertainty. Points toward extensions that account for uncertainty in the model itself. |
+| **34. Seurat et al.** | Robust longitudinal design for binary outcomes under model uncertainty. Another precedent for accounting for several plausible models. |
+| **35. Fayette et al.** | Robust and adaptive two-stage designs for nonlinear mixed-effects models. Suggests a way to update design assumptions as information becomes available. |
