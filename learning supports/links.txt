@@ -1,8 +1,33 @@
 copulas
 https://www.youtube.com/watch?v=b6aZJuwE3Cs
+https://www.youtube.com/watch?v=mhsTeZgip_k
 
-forest plots
+Comprendre la puissance, les distributions sous H_0 et H_1, et l’effet de la taille d’échantillon.
+https://www.youtube.com/watch?v=Rsc5znwR5FA
 
-two one sided test
+Relier taille d’effet, variabilité, effectif et probabilité de détecter un effet
+https://www.youtube.com/watch?v=VX_M3tIyiYk
 
-fisher matrix, power, tests, sd
+Passer à un calcul explicite de puissance et d’effectif dans le cas simple d’une moyenne normale.
+https://online.stat.psu.edu/stat415/Lesson10?
+
+Comprendre pourquoi l’inverse de l’information de Fisher donne une approximation de la covariance de l’estimateur, puis comment construire un intervalle de confiance.
+https://www.stat.umn.edu/geyer/5421/notes/likelihood.html?
+
+Comprendre comment un développement de Taylor permet d’approcher la variance d’une fonction de paramètres.
+https://www.statlect.com/asymptotic-theory/delta-method?
+
+Comprendre la statistique de test, sa loi asymptotique et sa démonstration.
+https://new.statlect.com/fundamentals-of-statistics/Wald-test?utm_source=chatgpt.com
+
+Comprendre les deux tests unilatéraux, les marges et les conclusions possibles. Vidéo de 16 min en section 9.1.
+https://lakens.github.io/statistical_inferences/09-equivalencetest.html?
+
+Lire les estimations, les barres d’incertitude et la ligne d’absence d’effet. Présentation accompagnée de diapositives.
+https://www.cochrane.org/fr/test-pre-recorded-webinar?
+
+
+
+Delta méthode (approx. for CI of non monotonic ratio transformation)
+relative bias
+relevance tests 
