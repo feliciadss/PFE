@@ -27,7 +27,7 @@ Lire les estimations, les barres d’incertitude et la ligne d’absence d’eff
 https://www.cochrane.org/fr/test-pre-recorded-webinar?
 
 
-
+FOREST PLOT
 Delta méthode (approx. for CI of non monotonic ratio transformation)
 relative bias
 relevance tests 
